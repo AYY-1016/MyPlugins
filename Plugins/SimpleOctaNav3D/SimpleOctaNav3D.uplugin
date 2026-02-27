@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "SimpleOctaNav3D",
+	"Description": "Advanced 3D pathfinding system combining A* grid navigation with an optimized octree-based spatial structure. Perfect for flying AI, voxel games, or free-space navigation.",
+	"Category": "Other",
+	"CreatedBy": "UE Dimension-chan",
+	"CreatedByURL": "https://space.bilibili.com/3546796546590975?spm_id_from=333.1007.0.0",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SimpleOctaNav3D",
+			"Type": "Runtime",
+			"LoadingPhase": "PreLoadingScreen"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ProceduralMeshComponent",
+			"Enabled": true
+		}
+	]
+}

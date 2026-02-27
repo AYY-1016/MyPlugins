@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-SimpleOctaNav3D-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"E:\ue4\project\NavAndPoolTest\Intermediate\Build\Win64\x64\NavAndPoolTestEditor\DebugGame\UnrealEd\SharedPCH.UnrealEd.NonOptimized.Cpp20.InclOrderUnreal5_0.h.obj"
+"E:\ue4\project\NavAndPoolTest\Plugins\SimpleOctaNav3D\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\SimpleOctaNav3D\Module.SimpleOctaNav3D.cpp.obj"
+"E:\ue4\project\NavAndPoolTest\Plugins\SimpleOctaNav3D\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\SimpleOctaNav3D\Default.rc2.res"
+/OUT:"E:\ue4\project\NavAndPoolTest\Plugins\SimpleOctaNav3D\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\SimpleOctaNav3D\UnrealEditor-SimpleOctaNav3D-Win64-DebugGame.lib"

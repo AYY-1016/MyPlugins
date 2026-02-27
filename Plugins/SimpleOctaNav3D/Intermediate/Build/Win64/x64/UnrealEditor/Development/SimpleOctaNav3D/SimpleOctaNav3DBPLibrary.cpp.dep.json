@@ -1,0 +1,16 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\hp\\desktop\\play\\plugins\\simpleoctanav3d\\source\\simpleoctanav3d\\private\\simpleoctanav3dbplibrary.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\hp\\desktop\\play\\intermediate\\build\\win64\\x64\\playeditor\\development\\unrealed\\sharedpch.unrealed.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleoctanav3d\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\simpleoctanav3d\\definitions.simpleoctanav3d.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleoctanav3d\\source\\simpleoctanav3d\\public\\simpleoctanav3dbplibrary.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleoctanav3d\\intermediate\\build\\win64\\unrealeditor\\inc\\simpleoctanav3d\\uht\\simpleoctanav3dbplibrary.generated.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleoctanav3d\\source\\simpleoctanav3d\\public\\simpleoctanav3d.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

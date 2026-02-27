@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-SimpleOctaNav3D.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/hp/Desktop/Play/Intermediate/Build/Win64/x64/PlayEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/hp/Desktop/Play/Plugins/SimpleOctaNav3D/Intermediate/Build/Win64/x64/UnrealEditor/Development/SimpleOctaNav3D/Module.SimpleOctaNav3D.cpp.obj"
+"C:/Users/hp/Desktop/Play/Plugins/SimpleOctaNav3D/Intermediate/Build/Win64/x64/UnrealEditor/Development/SimpleOctaNav3D/SimpleNavNode.cpp.obj"
+"C:/Users/hp/Desktop/Play/Plugins/SimpleOctaNav3D/Intermediate/Build/Win64/x64/UnrealEditor/Development/SimpleOctaNav3D/SimpleOctaNav3D.cpp.obj"
+"C:/Users/hp/Desktop/Play/Plugins/SimpleOctaNav3D/Intermediate/Build/Win64/x64/UnrealEditor/Development/SimpleOctaNav3D/SimpleOctaNavVolume3D.cpp.obj"
+"C:/Users/hp/Desktop/Play/Plugins/SimpleOctaNav3D/Intermediate/Build/Win64/x64/UnrealEditor/Development/SimpleOctaNav3D/Default.rc2.res"
+/OUT:"C:/Users/hp/Desktop/Play/Plugins/SimpleOctaNav3D/Intermediate/Build/Win64/x64/UnrealEditor/Development/SimpleOctaNav3D/UnrealEditor-SimpleOctaNav3D.lib"

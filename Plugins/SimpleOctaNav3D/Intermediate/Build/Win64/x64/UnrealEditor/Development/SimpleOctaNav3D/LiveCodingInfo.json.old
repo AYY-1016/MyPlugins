@@ -1,0 +1,13 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.SimpleOctaNav3D.cpp.obj": [
+			"SimpleOctaNav3D.init.gen.cpp.obj",
+			"SimpleOctaNavVolume3D.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"SimpleNavNode.cpp.obj",
+			"SimpleOctaNav3D.cpp.obj",
+			"SimpleOctaNavVolume3D.cpp.obj"
+		]
+	}
+}

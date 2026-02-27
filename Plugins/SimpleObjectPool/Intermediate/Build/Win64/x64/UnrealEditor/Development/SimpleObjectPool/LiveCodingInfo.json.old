@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.SimpleObjectPool.cpp.obj": [
+			"ObjectPoolSubsystem.gen.cpp.obj",
+			"SimpleObjectPool.init.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"ObjectPoolSubsystem.cpp.obj",
+			"SimpleObjectPool.cpp.obj"
+		]
+	}
+}

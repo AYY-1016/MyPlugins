@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\simpleobjectpool\\module.simpleobjectpool.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\hp\\desktop\\play\\intermediate\\build\\win64\\x64\\playeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\simpleobjectpool\\definitions.simpleobjectpool.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\unrealeditor\\inc\\simpleobjectpool\\uht\\objectpoolsubsystem.gen.cpp",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\source\\simpleobjectpool\\public\\objectpoolsubsystem.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\unrealeditor\\inc\\simpleobjectpool\\uht\\objectpoolsubsystem.generated.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\unrealeditor\\inc\\simpleobjectpool\\uht\\simpleobjectpool.init.gen.cpp",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\simpleobjectpool\\permoduleinline.gen.cpp",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

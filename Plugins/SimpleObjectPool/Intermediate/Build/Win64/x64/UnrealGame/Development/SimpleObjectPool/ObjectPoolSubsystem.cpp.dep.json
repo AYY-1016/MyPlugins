@@ -1,0 +1,33 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\source\\simpleobjectpool\\private\\objectpoolsubsystem.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\hp\\desktop\\play\\intermediate\\build\\win64\\x64\\play\\development\\engine\\sharedpch.engine.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\x64\\unrealgame\\development\\simpleobjectpool\\definitions.simpleobjectpool.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\source\\simpleobjectpool\\public\\objectpoolsubsystem.h",
+            "c:\\users\\hp\\desktop\\play\\plugins\\simpleobjectpool\\intermediate\\build\\win64\\unrealgame\\inc\\simpleobjectpool\\uht\\objectpoolsubsystem.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\aimodule\\classes\\aicontroller.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\aimodule\\classes\\aitypes.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\navigationsystem\\public\\navigationsystemtypes.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\ai\\navigation\\navagentselector.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\navagentselector.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\aimodule\\uht\\aitypes.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\gameplaytasks\\classes\\gameplaytaskownerinterface.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\gameplaytasks\\public\\gameplaytasktypes.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\gameplaytasks\\uht\\gameplaytaskownerinterface.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\gameplaytasks\\classes\\gameplaytask.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\gameplaytasks\\uht\\gameplaytask.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\aimodule\\classes\\perception\\aiperceptionlistenerinterface.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\aimodule\\uht\\aiperceptionlistenerinterface.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\aimodule\\classes\\genericteamagentinterface.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\aimodule\\uht\\genericteamagentinterface.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\source\\runtime\\engine\\public\\visuallogger\\visualloggerdebugsnapshotinterface.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\visualloggerdebugsnapshotinterface.generated.h",
+            "e:\\epic\\unrealengine\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\aimodule\\uht\\aicontroller.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

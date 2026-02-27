@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-SimpleObjectPool-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"E:\ue4\project\NavAndPoolTest\Intermediate\Build\Win64\x64\NavAndPoolTestEditor\DebugGame\UnrealEd\SharedPCH.UnrealEd.NonOptimized.Cpp20.InclOrderUnreal5_0.h.obj"
+"E:\ue4\project\NavAndPoolTest\Plugins\SimpleObjectPool\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\SimpleObjectPool\Module.SimpleObjectPool.cpp.obj"
+"E:\ue4\project\NavAndPoolTest\Plugins\SimpleObjectPool\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\SimpleObjectPool\Default.rc2.res"
+/OUT:"E:\ue4\project\NavAndPoolTest\Plugins\SimpleObjectPool\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\SimpleObjectPool\UnrealEditor-SimpleObjectPool-Win64-DebugGame.lib"
